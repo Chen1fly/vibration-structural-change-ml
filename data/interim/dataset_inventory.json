@@ -1,0 +1,59 @@
+{
+  "source_doi": "10.25835/dr0bu9oq",
+  "archive_sha256": "f2972e979b8b168846a3107ccb65bcf45406f99212e936433f2a99756479a0e0",
+  "source_member_count": 41,
+  "raw_recordings": 37,
+  "reference_recordings": 3,
+  "unique_setups": 35,
+  "sampling_frequencies_hz": [
+    599.9999715015306
+  ],
+  "raw_mat_format": "MATLAB level 5",
+  "raw_struct": "Dat",
+  "raw_struct_fields": [
+    "Fs",
+    "Time",
+    "Data",
+    "ChannelNames",
+    "ChannelUnits"
+  ],
+  "canonical_sensor_positions_cm": {
+    "Acc1": 50,
+    "Acc2": 72,
+    "Acc3": 94,
+    "Acc4": 116
+  },
+  "accepted_windows": 387,
+  "rejected_windows": 1,
+  "modal_file": {
+    "file": "Code_Ver\u00f6ffentlichung/Data/ModalProperties/LiveBeamModalData.mat",
+    "mat_variables": {
+      "mfMassCase": [
+        1655,
+        2
+      ],
+      "mfFreqAna": [
+        1655,
+        3
+      ],
+      "mfFreqAnaStds": [
+        1655,
+        3
+      ],
+      "mfFreqRef": [
+        1655,
+        3
+      ],
+      "mfFreqRefStds": [
+        1655,
+        3
+      ]
+    },
+    "identification_window_seconds": 30,
+    "mode_numbers": [
+      2,
+      3,
+      4
+    ]
+  }
+}

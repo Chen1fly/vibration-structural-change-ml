@@ -1,0 +1,21 @@
+Validation completed on the official Hannover cantilever-beam archive.
+
+- The ZIP and the extracted directory produced matching recording metadata.
+- The four named sensor channels were verified in 37 raw recordings.
+- The feature table contains 387 accepted windows and 122 predictors.
+- All 11 folds passed the recording, setup and mass partition checks.
+- All five model families completed 330 validation fits and 110 refits across the two tasks.
+- The recording predictions reproduce the saved pooled test metrics and confusion counts.
+- Two complete runs with seed 5730 matched byte-for-byte across 29 feature, audit and result files.
+- All 11 report figures passed image decoding checks.
+
+Classroom-technique verification
+
+- The 22 inner folds preserve recording isolation and keep each held-out mass together where required.
+- The 1,408 candidate scores, 8,899 held-out votes and 242 pooled rows passed split and scoring checks.
+- All final inner and outer technique fits converged.
+- At matched solver settings, the ZIP and cached-feature runs produced matching technique CSVs.
+- All 15 sensor subsets appear in each sensor-ablation fold.
+- The final 18 figures passed image decoding checks.
+
+The full experiment is run with python run_project.py.

@@ -1,0 +1,3 @@
+file,state_id,day,position_cm,mass_g,is_reference
+# data/raw/example_reference.mat,day1_ref,1,,,1
+# data/raw/example_40cm_10g.mat,day1_p40_m10,1,40,10,0

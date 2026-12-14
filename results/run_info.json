@@ -1,0 +1,50 @@
+{
+  "dataset_doi": "10.25835/dr0bu9oq",
+  "archive_sha256": "f2972e979b8b168846a3107ccb65bcf45406f99212e936433f2a99756479a0e0",
+  "features_sha256": "514767a7d0460da8265d429338da693afe4e63757660f4745351579f41787a25",
+  "configuration": {
+    "random_state": 5730,
+    "window_seconds": 30.0,
+    "welch_segment_seconds": 10.0,
+    "max_centered_peak_g": 5.0,
+    "spectral_band_edges_hz": [
+      0.5,
+      5.0,
+      20.0,
+      45.0,
+      75.0,
+      150.0
+    ],
+    "modal_bands_hz": {
+      "2": [
+        10.0,
+        20.0
+      ],
+      "3": [
+        25.0,
+        45.0
+      ],
+      "4": [
+        50.0,
+        75.0
+      ]
+    },
+    "learning_curve_fractions": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.3",
+    "threadpoolctl": "3.6.0",
+    "joblib": "1.5.2",
+    "tabulate": "0.9.0"
+  }
+}
